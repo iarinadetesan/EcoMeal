@@ -1,0 +1,194 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Netrom Summer Practice\\EcoMeal\\EcoMealApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD7BD4F-9FC4-B3BB-CC05-81C654A9D015}|EcoMealApp\\EcoMealApp.csproj|d:\\netrom summer practice\\ecomeal\\ecomealapp\\ecomealapp\\components\\layout\\restaurantcard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5AD7BD4F-9FC4-B3BB-CC05-81C654A9D015}|EcoMealApp\\EcoMealApp.csproj|solutionrelative:ecomealapp\\components\\layout\\restaurantcard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD7BD4F-9FC4-B3BB-CC05-81C654A9D015}|EcoMealApp\\EcoMealApp.csproj|d:\\netrom summer practice\\ecomeal\\ecomealapp\\ecomealapp\\components\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5AD7BD4F-9FC4-B3BB-CC05-81C654A9D015}|EcoMealApp\\EcoMealApp.csproj|solutionrelative:ecomealapp\\components\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD7BD4F-9FC4-B3BB-CC05-81C654A9D015}|EcoMealApp\\EcoMealApp.csproj|d:\\netrom summer practice\\ecomeal\\ecomealapp\\ecomealapp\\components\\layout\\restaurantcomponent.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5AD7BD4F-9FC4-B3BB-CC05-81C654A9D015}|EcoMealApp\\EcoMealApp.csproj|solutionrelative:ecomealapp\\components\\layout\\restaurantcomponent.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD7BD4F-9FC4-B3BB-CC05-81C654A9D015}|EcoMealApp\\EcoMealApp.csproj|d:\\netrom summer practice\\ecomeal\\ecomealapp\\ecomealapp\\components\\layout\\restaurantmodal.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5AD7BD4F-9FC4-B3BB-CC05-81C654A9D015}|EcoMealApp\\EcoMealApp.csproj|solutionrelative:ecomealapp\\components\\layout\\restaurantmodal.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD7BD4F-9FC4-B3BB-CC05-81C654A9D015}|EcoMealApp\\EcoMealApp.csproj|d:\\netrom summer practice\\ecomeal\\ecomealapp\\ecomealapp\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5AD7BD4F-9FC4-B3BB-CC05-81C654A9D015}|EcoMealApp\\EcoMealApp.csproj|solutionrelative:ecomealapp\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD7BD4F-9FC4-B3BB-CC05-81C654A9D015}|EcoMealApp\\EcoMealApp.csproj|d:\\netrom summer practice\\ecomeal\\ecomealapp\\ecomealapp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{5AD7BD4F-9FC4-B3BB-CC05-81C654A9D015}|EcoMealApp\\EcoMealApp.csproj|solutionrelative:ecomealapp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD7BD4F-9FC4-B3BB-CC05-81C654A9D015}|EcoMealApp\\EcoMealApp.csproj|d:\\netrom summer practice\\ecomeal\\ecomealapp\\ecomealapp\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5AD7BD4F-9FC4-B3BB-CC05-81C654A9D015}|EcoMealApp\\EcoMealApp.csproj|solutionrelative:ecomealapp\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD7BD4F-9FC4-B3BB-CC05-81C654A9D015}|EcoMealApp\\EcoMealApp.csproj|d:\\netrom summer practice\\ecomeal\\ecomealapp\\ecomealapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AD7BD4F-9FC4-B3BB-CC05-81C654A9D015}|EcoMealApp\\EcoMealApp.csproj|solutionrelative:ecomealapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD7BD4F-9FC4-B3BB-CC05-81C654A9D015}|EcoMealApp\\EcoMealApp.csproj|d:\\netrom summer practice\\ecomeal\\ecomealapp\\ecomealapp\\components\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5AD7BD4F-9FC4-B3BB-CC05-81C654A9D015}|EcoMealApp\\EcoMealApp.csproj|solutionrelative:ecomealapp\\components\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD7BD4F-9FC4-B3BB-CC05-81C654A9D015}|EcoMealApp\\EcoMealApp.csproj|d:\\netrom summer practice\\ecomeal\\ecomealapp\\ecomealapp\\components\\layout\\restaurantcard.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{5AD7BD4F-9FC4-B3BB-CC05-81C654A9D015}|EcoMealApp\\EcoMealApp.csproj|solutionrelative:ecomealapp\\components\\layout\\restaurantcard.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RestaurantComponent.razor",
+              "DocumentMoniker": "D:\\Netrom Summer Practice\\EcoMeal\\EcoMealApp\\EcoMealApp\\Components\\Layout\\RestaurantComponent.razor",
+              "RelativeDocumentMoniker": "EcoMealApp\\Components\\Layout\\RestaurantComponent.razor",
+              "ToolTip": "D:\\Netrom Summer Practice\\EcoMeal\\EcoMealApp\\EcoMealApp\\Components\\Layout\\RestaurantComponent.razor",
+              "RelativeToolTip": "EcoMealApp\\Components\\Layout\\RestaurantComponent.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-30T17:37:38.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.razor",
+              "DocumentMoniker": "D:\\Netrom Summer Practice\\EcoMeal\\EcoMealApp\\EcoMealApp\\Components\\App.razor",
+              "RelativeDocumentMoniker": "EcoMealApp\\Components\\App.razor",
+              "ToolTip": "D:\\Netrom Summer Practice\\EcoMeal\\EcoMealApp\\EcoMealApp\\Components\\App.razor",
+              "RelativeToolTip": "EcoMealApp\\Components\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-29T10:44:01.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Weather.razor",
+              "DocumentMoniker": "D:\\Netrom Summer Practice\\EcoMeal\\EcoMealApp\\EcoMealApp\\Components\\Pages\\Weather.razor",
+              "RelativeDocumentMoniker": "EcoMealApp\\Components\\Pages\\Weather.razor",
+              "ToolTip": "D:\\Netrom Summer Practice\\EcoMeal\\EcoMealApp\\EcoMealApp\\Components\\Pages\\Weather.razor",
+              "RelativeToolTip": "EcoMealApp\\Components\\Pages\\Weather.razor",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-29T06:54:47.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RestaurantCard.razor",
+              "DocumentMoniker": "D:\\Netrom Summer Practice\\EcoMeal\\EcoMealApp\\EcoMealApp\\Components\\Layout\\RestaurantCard.razor",
+              "RelativeDocumentMoniker": "EcoMealApp\\Components\\Layout\\RestaurantCard.razor",
+              "ToolTip": "D:\\Netrom Summer Practice\\EcoMeal\\EcoMealApp\\EcoMealApp\\Components\\Layout\\RestaurantCard.razor",
+              "RelativeToolTip": "EcoMealApp\\Components\\Layout\\RestaurantCard.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-29T07:39:57.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RestaurantModal.razor",
+              "DocumentMoniker": "D:\\Netrom Summer Practice\\EcoMeal\\EcoMealApp\\EcoMealApp\\Components\\Layout\\RestaurantModal.razor",
+              "RelativeDocumentMoniker": "EcoMealApp\\Components\\Layout\\RestaurantModal.razor",
+              "ToolTip": "D:\\Netrom Summer Practice\\EcoMeal\\EcoMealApp\\EcoMealApp\\Components\\Layout\\RestaurantModal.razor",
+              "RelativeToolTip": "EcoMealApp\\Components\\Layout\\RestaurantModal.razor",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-30T16:37:39.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "bootstrap.js",
+              "DocumentMoniker": "D:\\Netrom Summer Practice\\EcoMeal\\EcoMealApp\\EcoMealApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+              "RelativeDocumentMoniker": "EcoMealApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+              "ToolTip": "D:\\Netrom Summer Practice\\EcoMeal\\EcoMealApp\\EcoMealApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+              "RelativeToolTip": "EcoMealApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-06-30T16:45:41.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "D:\\Netrom Summer Practice\\EcoMeal\\EcoMealApp\\EcoMealApp\\Components\\_Imports.razor",
+              "RelativeDocumentMoniker": "EcoMealApp\\Components\\_Imports.razor",
+              "ToolTip": "D:\\Netrom Summer Practice\\EcoMeal\\EcoMealApp\\EcoMealApp\\Components\\_Imports.razor",
+              "RelativeToolTip": "EcoMealApp\\Components\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-30T16:45:05.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Netrom Summer Practice\\EcoMeal\\EcoMealApp\\EcoMealApp\\Program.cs",
+              "RelativeDocumentMoniker": "EcoMealApp\\Program.cs",
+              "ToolTip": "D:\\Netrom Summer Practice\\EcoMeal\\EcoMealApp\\EcoMealApp\\Program.cs",
+              "RelativeToolTip": "EcoMealApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T16:44:23.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Counter.razor",
+              "DocumentMoniker": "D:\\Netrom Summer Practice\\EcoMeal\\EcoMealApp\\EcoMealApp\\Components\\Pages\\Counter.razor",
+              "RelativeDocumentMoniker": "EcoMealApp\\Components\\Pages\\Counter.razor",
+              "ToolTip": "D:\\Netrom Summer Practice\\EcoMeal\\EcoMealApp\\EcoMealApp\\Components\\Pages\\Counter.razor",
+              "RelativeToolTip": "EcoMealApp\\Components\\Pages\\Counter.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-30T16:34:48.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RestaurantCard.razor.css",
+              "DocumentMoniker": "D:\\Netrom Summer Practice\\EcoMeal\\EcoMealApp\\EcoMealApp\\Components\\Layout\\RestaurantCard.razor.css",
+              "RelativeDocumentMoniker": "EcoMealApp\\Components\\Layout\\RestaurantCard.razor.css",
+              "ToolTip": "D:\\Netrom Summer Practice\\EcoMeal\\EcoMealApp\\EcoMealApp\\Components\\Layout\\RestaurantCard.razor.css",
+              "RelativeToolTip": "EcoMealApp\\Components\\Layout\\RestaurantCard.razor.css",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwBcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-06-29T07:44:15.301Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+﻿<Modal @ref="restaurantModal" />
+
+<Button Color="ButtonColor.Primary"
+        @onclick="ShowRestaurantComponent">
+    Show Restaurant
+</Button>
+
+@code {
+    [Parameter]
+    public string RestaurantName { get; set; } = string.Empty;
+
+    [Parameter]
+    public string Description { get; set; } = string.Empty;
+
+    [Parameter]
+    public string Packets { get; set; } = string.Empty;
+
+    private Modal restaurantModal = default!;
+
+    private async Task ShowRestaurantComponent()
+    {
+        var parameters = new Dictionary<string, object>
+        {
+            [nameof(RestaurantComponent.RestaurantName)] = RestaurantName,
+            [nameof(RestaurantComponent.Description)] = Description,
+            [nameof(RestaurantComponent.Packets)] = Packets
+        };
+
+        await restaurantModal.ShowAsync<RestaurantComponent>(
+            title: RestaurantName,
+            parameters: parameters
+        );
+    }
+}

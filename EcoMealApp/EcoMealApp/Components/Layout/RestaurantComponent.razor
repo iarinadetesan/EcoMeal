@@ -1,0 +1,16 @@
+﻿<h3>@RestaurantName</h3>
+
+<p>@Description</p>
+
+<p>@Packets</p>
+
+@code {
+    [Parameter]
+    public string RestaurantName { get; set; } = string.Empty;
+
+    [Parameter]
+    public string Description { get; set; } = string.Empty;
+
+    [Parameter]
+    public string Packets { get; set; } = string.Empty;
+}

@@ -1,0 +1,24 @@
+/* CSS for Card component */
+
+.card[b-g8zwi6erkk] {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 16px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 25%;
+}
+
+    .card img[b-g8zwi6erkk] {
+        width: 100%;
+        border-radius: 8px;
+        margin-bottom: 12px;
+    }
+    .card h3[b-g8zwi6erkk] {
+        margin-top: 0;
+        font-size: 1.25rem;
+    }
+    .card p[b-g8zwi6erkk] {
+        font-size: 1rem;
+        line-height: 1.5;
+    }

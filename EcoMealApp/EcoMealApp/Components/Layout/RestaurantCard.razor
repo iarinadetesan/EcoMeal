@@ -1,0 +1,29 @@
+﻿@rendermode InteractiveServer
+
+
+    <Card Style="width: 25%; padding: 4px;">
+
+        <img src="/images/restaurant.jpg" alt="Restaurant image">
+        <h3>
+        @RestaurantName
+        </h3>
+        <p>
+            @Description
+            
+        </p>
+        <p> 
+            @Packets
+        </p>
+    <RestaurantModal RestaurantName="@RestaurantName" Description="@Description" Packets="@Packets"></RestaurantModal>
+
+    </Card>
+   
+
+@code {
+    [Parameter]
+    public string RestaurantName { get; set; }
+    [Parameter]
+    public string Description { get; set; }
+    [Parameter]
+    public string Packets { get; set; }
+}

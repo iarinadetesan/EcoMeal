@@ -1,0 +1,56 @@
+﻿@page "/weather"
+@attribute [StreamRendering]
+
+<PageTitle>Weather</PageTitle>
+
+<h1>Restaurants</h1>
+
+<p>This component demonstrates showing data.</p>
+
+@if (restaurants == null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <div class="d-flex flex-row flex-wrap gap-3" style="width: 100%;">
+        @foreach (var restaurant in restaurants)
+        {
+            <RestaurantCard RestaurantName="@restaurant.Name" Description="@restaurant.Description" Packets="@restaurant.Packets"></RestaurantCard>
+        }
+    </div>
+    
+    
+    
+
+    
+}
+
+@code {
+    
+    private Restaurants[]? restaurants;
+
+    protected override async Task OnInitializedAsync()
+    {
+        // Simulate asynchronous loading to demonstrate streaming rendering
+        await Task.Delay(500);
+
+        var restaurantNames = new[] { "The Gourmet Kitchen", "Seafood Delight", "Pasta Palace", "Sushi World", "Burger Haven" };
+
+
+        restaurants = restaurantNames.Select(name => new Restaurants
+        {
+            Name = name,
+            Description = $"A delightful {name.ToLower()} experience!",
+            Packets = $"{Random.Shared.Next(1, 10)} packets"
+        }).ToArray();
+    }
+
+
+    private class Restaurants
+    {
+        public string Name { get; set; }
+        public string Description { get; set; }
+        public string Packets { get; set; }
+    }
+}
